@@ -3,6 +3,7 @@ from google.adk.agents import Agent
 from google.adk.sessions import InMemorySessionService
 from google.adk.runners import Runner
 from google.genai import types
+from google.adk.models.lite_llm import LiteLlm
 
 from dotenv import load_dotenv
 load_dotenv()
@@ -13,7 +14,7 @@ warnings.filterwarnings("ignore")
 # --- Step 1: Define the Agent ---
 agent = Agent(
     name="helpful_agent",
-    model="openai/gpt-4",
+    model=LiteLlm(model="openai/gpt-4o-mini"),
     description="A helpful assistant that answers user questions.",
     instruction="You are a friendly and concise assistant. Answer user questions clearly.",
 )
