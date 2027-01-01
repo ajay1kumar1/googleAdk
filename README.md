@@ -38,8 +38,4 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## About the Course
-
-This course takes you from zero to production-ready AI agents using Google's ADK. You will learn how to build agents that use tools, maintain conversation memory, enforce safety guardrails, and deploy to Google Cloud. By the end, you will have built a complete AI Travel Planner that ties together everything you learned.
-
-**[Enroll in the course on Udemy](https://www.udemy.com/course/google-agent-development-kit-adk-build-deploy-ai-agents/?referralCode=8DCB8B8200F052259DE4)**
+## About Aj - ajay1kumar1
